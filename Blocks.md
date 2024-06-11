@@ -64,3 +64,4 @@
 ![image](https://github.com/NobleSkye/Agents/assets/118846397/759ac056-3d02-4042-995c-5d96cf6dc716)
 
 ### Random 2 way
+![image](https://github.com/NobleSkye/Agents/assets/118846397/4c62bd24-493a-4684-8e8c-850f68e30d0c)
