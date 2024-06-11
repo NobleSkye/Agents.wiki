@@ -1,1 +1,1 @@
-Welcome to the Agents wiki!
+Agents is a datapack that lets you create armour stands that move depending on what block they are on.
