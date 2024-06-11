@@ -3,38 +3,38 @@
 
 (nbt mods are installed you may or may not see this extra info)
 
-### Movements
-* Walk
+## Movements
+### Walk
 
 ![image](https://github.com/NobleSkye/Agents/assets/118846397/aaf5bdbf-7865-49b4-a2b1-ff36124b20c2)
 
-* Redirect
+### Redirect
 
 ![image](https://github.com/NobleSkye/Agents/assets/118846397/f1016cca-dcb7-4dfe-aaa3-c582293c223e)
 
-* Up
+### Up
 
 ![image](https://github.com/NobleSkye/Agents/assets/118846397/4d68ffd2-b8c0-45d4-ade4-9340be8cf0b8)
 
-* Down
+### Down
 
 ![image](https://github.com/NobleSkye/Agents/assets/118846397/2cf1fbab-2138-4376-8307-e49d44a5ce08)
 
-* Left
+### Left
 ![image](https://github.com/NobleSkye/Agents/assets/118846397/b413756f-c355-4fff-b10a-e291e3fa24bc)
 
-* Right
+### Right
 
 ![image](https://github.com/NobleSkye/Agents/assets/118846397/d6ebecfb-a44f-43c7-84b2-cecb34b55e7b)
 
-* Jump
+### Jump
 
 ![image](https://github.com/NobleSkye/Agents/assets/118846397/0b018601-d382-4123-927a-5dce4db3b1bd)
 
-* Jump 2
+### Jump 2
 
 ![image](https://github.com/NobleSkye/Agents/assets/118846397/1afcd54f-2af9-4e03-b413-6d37127c02c3)
 
-* Push
+### Push
 
 ![image](https://github.com/NobleSkye/Agents/assets/118846397/813d93f7-4b10-4fa2-acce-2c168267ce85)
