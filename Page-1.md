@@ -38,3 +38,29 @@
 ### Push
 
 ![image](https://github.com/NobleSkye/Agents/assets/118846397/813d93f7-4b10-4fa2-acce-2c168267ce85)
+
+### Redirect 45
+![image](https://github.com/NobleSkye/Agents/assets/118846397/b6cbf831-4c89-4fa1-8c61-b5320490f233)
+
+### Kill / Remove
+![image](https://github.com/NobleSkye/Agents/assets/118846397/304b3fa8-a0b5-4621-89df-1299ff7fd4ca)
+
+### Jump up
+![image](https://github.com/NobleSkye/Agents/assets/118846397/50c8d737-8cff-4bf5-a04a-21caaa565548)
+
+### Jump Down
+![image](https://github.com/NobleSkye/Agents/assets/118846397/98da9f81-7c0c-4d64-83af-f8aff7606507)
+
+### Right 45
+![image](https://github.com/NobleSkye/Agents/assets/118846397/cbe8a768-d184-4adf-817d-4b5937f09e7f)
+
+### Left 45
+![image](https://github.com/NobleSkye/Agents/assets/118846397/6b600bd2-d5fa-4857-a707-d4702b91cdc7)
+
+### Random 4 way
+![image](https://github.com/NobleSkye/Agents/assets/118846397/efc74040-d8e9-41ec-9277-5944b8ab0289)
+
+### Random 8 Way
+![image](https://github.com/NobleSkye/Agents/assets/118846397/759ac056-3d02-4042-995c-5d96cf6dc716)
+
+### Random 2 way
