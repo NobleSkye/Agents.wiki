@@ -1,6 +1,6 @@
 # Logic Gates
 logic gates are super useful for when creating complex machines and contraptions
-here are a few examples of some logic gates by @Supertoady
+here are a few examples of some logic gates by **Supertoady**
 
 Note These are not the only way to build the Logic Gates. 
 
