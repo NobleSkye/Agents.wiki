@@ -1,4 +1,19 @@
-A small preview of the pages that come with Agents
+## Creating a World
+Quick Step By Step To Creating a World For Using Agents In the Most Simple Way Read First
+
+Part 1
+1. Open Minecraft
+2. Click Singleplayer
+3. Create New World
+4. Make the world Creative
+5. In World Settings (1.20.x +) Choose Superflat
+6. In Customize Click Presents
+7. Paste ```minecraft:smooth_quartz;minecraft:the_void``` Where you See the long Text Box
+8. Click Use Preset
+
+Part 2.
+After you Click Use Preset goto ```more``` then ```Datapacks``` drag and drop the datapack into the game window
+Select Agents and Create World And Enjoy
 
 ### Inventory
 A Quick Wide Shot of all the blocks
