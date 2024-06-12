@@ -1,7 +1,7 @@
 # Logic Gates
 logic gates are super useful for when creating complex machines and contraptions
-here are a few examples of some 
-Note These are no the only way to build the Logic Gates
+here are a few examples of some logic gates by @Supertoady
+Note These are not the only way to build the Logic Gates. 
 
 ## OR Gate
 ![image](https://github.com/NobleSkye/Agents/assets/118846397/3dc089a0-7f6e-4290-a4bb-e194d74fd764)
