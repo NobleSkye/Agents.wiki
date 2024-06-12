@@ -72,7 +72,7 @@
 
 ***
 ### Random 4 way
-![image](https://github.com/NobleSkye/Agents/assets/118846397/efc74040-d8e9-41ec-9277-5944b8ab0289)
+![image](https://github.com/NobleSkye/Agents/assets/118846397/wwefc74040-d8e9-41ec-9277-5944b8ab0289)
 
 ***
 ### Random 8 Way
