@@ -8,7 +8,7 @@ Note These are no the only way to build the Logic Gates
 OR Gates works by both trap doors being closed killing the agent but if either are open it will pass right through onto the next step in the build
 
 ## AND Gate
-![image](https://github.com/NobleSkye/Agents/assets/118846397/beabed44-dd7f-4ca1-af61-42a5b0ce76fd)
+![image](https://github.com/NobleSkye/Agents/assets/118846397/db14a2a6-6f3e-48e5-a4fc-92f9ba7d6b5e)
 AND Gates work by both trapdoors have to be open or closed at the same time to move onto the next step in the build
 
 ## NAND Gate
