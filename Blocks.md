@@ -1,4 +1,4 @@
-## Agents
+# Agents
 ![Agent](https://github.com/NobleSkye/Agents/assets/118846397/5ba8ed16-1df3-42d9-9834-a36b60840ae4)
 
 (nbt mods are installed you may or may not see this extra info)
